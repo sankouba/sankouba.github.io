@@ -1,0 +1,157 @@
+/* ===== Base ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #1c2333;
+  background: #f5f7fb;
+}
+
+a { color: #2f7bff; }
+
+/* ===== En-tête ===== */
+header {
+  background: #0a0f1e;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.logo {
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+nav ul { list-style: none; display: flex; gap: 20px; flex-wrap: wrap; }
+
+nav ul a {
+  color: #d5dbe8;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+nav ul a:hover { color: #fff; }
+
+/* ===== Sections ===== */
+main { max-width: 1000px; margin: 0 auto; padding: 0 20px 40px; }
+
+section { padding: 40px 0 10px; }
+
+h2 {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  padding-left: 14px;
+  border-left: 5px solid #2f7bff;
+  color: #0a0f1e;
+}
+
+h3 { font-size: 1.1rem; margin-bottom: 6px; color: #0a0f1e; }
+
+.subhead { margin: 28px 0 14px; font-size: 1.2rem; }
+
+/* ===== Accueil ===== */
+.hero {
+  background: #0a0f1e;
+  color: #fff;
+  margin: 0 -20px;
+  padding: 60px 40px;
+  border-radius: 0 0 16px 16px;
+  text-align: left;
+}
+
+.hero > * { max-width: 760px; }
+
+.tag {
+  display: inline-block;
+  background: #2f7bff;
+  color: #fff;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.hero h1 { font-size: 3rem; line-height: 1.1; margin-bottom: 10px; }
+.subtitle { font-size: 1.3rem; color: #d5dbe8; margin-bottom: 14px; }
+.lead { color: #b8c1d6; margin-bottom: 26px; }
+
+.button {
+  display: inline-block;
+  background: #2f7bff;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.button:hover { background: #1f66e0; }
+
+/* ===== Cartes ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(10, 15, 30, 0.1);
+}
+
+.card.wide p + p { margin-top: 12px; }
+
+.meta { color: #5b6477; font-size: 0.9rem; margin-bottom: 8px; }
+
+.card ul { margin-left: 18px; }
+
+.note { margin-top: 20px; color: #3a4357; }
+
+/* ===== Liens ===== */
+.links { list-style: none; display: flex; gap: 14px; flex-wrap: wrap; }
+
+.links a {
+  display: inline-block;
+  background: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 1px 4px rgba(10, 15, 30, 0.1);
+}
+
+.links a:hover { background: #2f7bff; color: #fff; }
+
+/* ===== Pied de page ===== */
+footer {
+  background: #0a0f1e;
+  color: #b8c1d6;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 600px) {
+  .hero h1 { font-size: 2.2rem; }
+  nav { flex-direction: column; align-items: flex-start; }
+}
